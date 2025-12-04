@@ -1,0 +1,8 @@
+{
+  "name": "AirDraw",
+  "description": "Write and draw in the air using hand gestures, then convert your aerial sketches into digital notes and diagrams using Gemini AI.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
